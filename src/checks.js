@@ -27,6 +27,7 @@ export async function visit(page, url, width, exercise, flow, mode) {
   const { call, on, evaluate } = page
   const stats = { writes:0, errors:0, blocked:0 }
   let fault
+  let pageStatus
   let active = false
   async function intercept({requestId,request}) {
     const u = new URL(request.url)
@@ -52,7 +53,11 @@ export async function visit(page, url, width, exercise, flow, mode) {
   const off = on((method,params) => {
     if (method === 'Fetch.requestPaused') intercept(params).catch(e => { fault = e })
     if (method === 'Runtime.exceptionThrown') stats.errors++
+    if (method === 'Network.responseReceived' && params.type === 'Document' &&
+        params.frameId === rootFrame) pageStatus = params.response.status
   })
+  const { frameTree } = await call('Page.getFrameTree')
+  const rootFrame = frameTree.frame.id
   try {
     await call('Runtime.enable')
     await call('Network.enable')
@@ -69,6 +74,7 @@ export async function visit(page, url, width, exercise, flow, mode) {
       if (ready) break
     }
     if (!ready) throw Error('Page did not finish loading')
+    if (!pageStatus || pageStatus >= 400) throw Error('Page returned HTTP ' + (pageStatus || 'unknown'))
     await wait(400)
     active = true
     const result = await exercise(stats)

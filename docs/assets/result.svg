@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 316" role="img" aria-labelledby="title desc">
+<title id="title">The same form before and after a fix</title>
+<desc id="desc">Rejection and offline checks report false success. A double click sends two writes. The fixed version passes all three checks.</desc>
+<rect width="920" height="316" rx="16" fill="#16191e"/>
+<g font-family="ui-monospace,Consolas,monospace" font-size="17" fill="#eef0f2">
+<rect x="32" y="30" width="11" height="16" fill="#ff6024"/>
+<text x="56" y="44" font-weight="bold">DEMO  /  PROFILE FORM</text>
+<text x="888" y="44" text-anchor="end" fill="#afb8c1">8 checks · 3 scenarios</text>
+<path d="M32 70h856M32 126h856M32 179h856M32 232h856" stroke="#353940"/>
+<g font-size="15" fill="#b2b9c1">
+<text x="32" y="105">SCENARIO</text><text x="305" y="105">BEFORE</text><text x="626" y="105">AFTER</text>
+</g>
+<text x="32" y="160">HTTP 500</text><text x="32" y="213">Offline</text><text x="32" y="268">Double click</text>
+<g fill="#ff956f"><text x="305" y="160">×  Shows “Saved”</text><text x="305" y="213">×  Shows “Saved”</text><text x="305" y="268">×  2 requests</text></g>
+<g fill="#79e0b0"><text x="626" y="160">✓  Shows error</text><text x="626" y="213">✓  Shows error</text><text x="626" y="268">✓  1 request</text></g></g></svg>

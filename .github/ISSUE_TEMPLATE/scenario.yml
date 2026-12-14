@@ -1,0 +1,12 @@
+name: Propose a scenario
+description: Suggest a repeatable failure case for the lab
+title: "[Scenario] "
+labels: [enhancement]
+body:
+  - type: textarea
+    id: proposal
+    attributes:
+      label: What should the user see, and what actually happens?
+      description: Include a small, synthetic example and a measurable pass condition.
+    validations:
+      required: true

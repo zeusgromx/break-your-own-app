@@ -15,7 +15,7 @@ $('locale').value = lang
 $('locale').onchange = () => {
   lang = $('locale').value
   url.searchParams.set('lang',lang)
-  history.replaceState(null,'',url)
+  if (location.protocol !== 'file:') history.replaceState(null,'',url)
   render()
 }
 
@@ -37,7 +37,7 @@ function render() {
     button.onclick = () => {
       scenario = i
       url.hash = key
-      history.replaceState(null,'',url)
+      if (location.protocol !== 'file:') history.replaceState(null,'',url)
       render()
       $('cases').children[i].focus()
     }

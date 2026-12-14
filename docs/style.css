@@ -8,7 +8,7 @@ nav{height:72px;font-size:.9rem}
 a{color:inherit;text-decoration:none;font-weight:600}
 a:hover{text-decoration:underline}
 .brand{margin-inline-end:auto;letter-spacing:-.5px;font-size:1.05rem;line-height:1.2}
-.brand b{background:var(--orange);color:#101112;width:32px;height:32px;flex:none;display:grid;place-items:center;font:bold 23px monospace}
+.brand b{background:var(--orange);color:#101112;width:32px;height:32px;flex:none;display:grid;place-items:center;font:bold 19px monospace;letter-spacing:-2px;border-radius:4px}
 button,select{font:inherit;cursor:pointer;font-size:.91rem;font-weight:600;border:0;border-radius:7px}
 select{background:#26282d;color:white;padding:7px 9px;max-width:34vw}
 button:focus-visible,a:focus-visible,select:focus-visible{outline:3px solid #5190fd;outline-offset:3px}
