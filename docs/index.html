@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Break Your Own App · Interactive failure lab</title>
+  <meta name="description" content="Simulate double clicks, offline submissions and server errors. Compare broken and fixed forms, then run local browser checks on your own app.">
+  <meta property="og:image" content="https://zeusgromx.github.io/break-your-own-app/assets/cover.jpg">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="languages.js"></script>
+  <script defer src="lab.js"></script>
+</head>
+<body>
+<header><nav>
+  <a class="brand" href="./" dir="ltr"><b aria-hidden="true">/ /</b>Break Your Own App</a>
+  <select id="locale" aria-label="Language"></select>
+  <a href="https://github.com/zeusgromx/break-your-own-app" dir="ltr">GitHub ↗</a>
+</nav></header>
+<main>
+  <div class="label"><i></i><span data-t="demo"></span></div>
+  <h1 data-t="title"></h1>
+  <p data-t="intro"></p>
+  <section class="bench">
+    <div id="cases"></div>
+    <button id="run"></button>
+  </section>
+  <div id="pair" aria-live="polite"></div>
+  <aside><strong data-t="tips"></strong><span id="tip"></span></aside>
+  <footer><a id="guide"></a><code dir="ltr">npm run demo</code></footer>
+</main>
+</body></html>

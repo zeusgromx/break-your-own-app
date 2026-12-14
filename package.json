@@ -1,0 +1,16 @@
+{
+  "name": "break-your-own-app",
+  "version": "0.1.0",
+  "description": "Local browser checks for false success, duplicate submissions and responsive layout regressions.",
+  "type": "module",
+  "bin": { "break-your-own-app": "./src/cli.js" },
+  "scripts": {
+    "test": "node --test",
+    "demo": "node src/cli.js --demo",
+    "lab": "node src/lab.js"
+  },
+  "engines": { "node": ">=22.15" },
+  "license": "MIT",
+  "repository": "github:zeusgromx/break-your-own-app",
+  "keywords": ["browser-testing", "qa", "local-first", "regression-testing", "cli"]
+}

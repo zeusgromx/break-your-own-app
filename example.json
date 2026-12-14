@@ -1,0 +1,6 @@
+{
+  "button": "#save",
+  "endpoint": "/api/profile",
+  "success": "#saved",
+  "fill": { "#name": "Ada" }
+}
