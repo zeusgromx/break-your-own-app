@@ -17,13 +17,14 @@ test('localized lab renders at 375 px and runs all cases', {skip: !process.env.B
             select.value = code
             select.dispatchEvent(new Event('change'))
             const root = document.documentElement
-            return [root.lang,root.dir,root.scrollWidth,document.querySelector('h1').innerText]
+            return [root.lang,root.dir,innerWidth,root.scrollWidth - root.clientWidth,document.querySelector('h1').innerText]
           })
         },Object.keys(globalThis.byoaLanguages))
-        for (const [code,dir,width,title] of layouts) {
+        for (const [code,dir,width,overflow,title] of layouts) {
           assert.equal(dir,code === 'ar' ? 'rtl' : 'ltr')
           assert.equal(title,globalThis.byoaLanguages[code].title)
           assert.equal(width,375,code)
+          assert.equal(overflow,0,code)
         }
         for (const i of [0,1,2]) {
           const counts = await browser.evaluate(async index => {

@@ -12,7 +12,7 @@ export async function serve(port = 0) {
   const server = createServer(async (req,res) => {
     const path = req.url.split('?')[0].slice(1) || 'index.html'
     if (req.method !== 'GET' || !files.has(path)) {
-      res.writeHead(404).end()
+      res.writeHead(404,{'Content-Type':'text/plain'}).end('Not found')
       return
     }
     try {

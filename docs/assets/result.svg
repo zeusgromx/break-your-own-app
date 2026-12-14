@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 316" role="img" aria-labelledby="title desc">
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="316" viewBox="0 0 920 316" role="img" aria-labelledby="title desc">
 <title id="title">The same form before and after a fix</title>
 <desc id="desc">Rejection and offline checks report false success. A double click sends two writes. The fixed version passes all three checks.</desc>
 <rect width="920" height="316" rx="16" fill="#16191e"/>
